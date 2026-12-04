@@ -863,17 +863,17 @@ An implementation claiming v0.2 conformance MUST:
 
 ## 15. Open questions
 
-These are known gaps. Each has, or will have, a GitHub issue. They do not block the Milestone 3 building blocks, but OQ-1 and OQ-3 must be settled before a multi-party deployment.
+These are known gaps. Each links to its GitHub issue. They do not block the Milestone 3 building blocks, but OQ-1 and OQ-3 must be settled before a multi-party deployment.
 
 | ID | Question |
 | --- | --- |
-| OQ-1 | Trust bundle rotation and authority key rollover: how endpoints move from one bundle to the next without a flag day. |
-| OQ-2 | Credential privacy: subjects are visible to passive observers. Option: encrypt the client credential under a key derived from `ss_E`, at the cost of one more round trip for server-first designs. |
-| OQ-3 | How authorities agree on the content of each revocation list (coordinator, or a simple consensus protocol). |
-| OQ-4 | Availability of identity providers that issue ML-DSA-signed, PoP-bound assertions for the ZSK-PQ profile in production. |
-| OQ-5 | Profiles for datagram transports and constrained devices (compact credentials, fragmentation). |
-| OQ-6 | Whether to keep SHA-384, or move to SHA3-384 or SHAKE256 for the hash and KDF. |
-| OQ-7 | Whether a hybrid mode (ML-KEM-768 combined with X25519) should be offered for deployments that require it. |
+| [OQ-1](https://github.com/kaymyg/post-quantum-architecture/issues/9) | Trust bundle rotation and authority key rollover: how endpoints move from one bundle to the next without a flag day. |
+| [OQ-2](https://github.com/kaymyg/post-quantum-architecture/issues/10) | Credential privacy: subjects are visible to passive observers. Option: encrypt the client credential under a key derived from `ss_E`, at the cost of one more round trip for server-first designs. |
+| [OQ-3](https://github.com/kaymyg/post-quantum-architecture/issues/11) | How authorities agree on the content of each revocation list (coordinator, or a simple consensus protocol). |
+| [OQ-4](https://github.com/kaymyg/post-quantum-architecture/issues/12) | Availability of identity providers that issue ML-DSA-signed, PoP-bound assertions for the ZSK-PQ profile in production. |
+| [OQ-5](https://github.com/kaymyg/post-quantum-architecture/issues/13) | Profiles for datagram transports and constrained devices (compact credentials, fragmentation). |
+| [OQ-6](https://github.com/kaymyg/post-quantum-architecture/issues/14) | Whether to keep SHA-384, or move to SHA3-384 or SHAKE256 for the hash and KDF. |
+| [OQ-7](https://github.com/kaymyg/post-quantum-architecture/issues/15) | Whether a hybrid mode (ML-KEM-768 combined with X25519) should be offered for deployments that require it. |
 
 ---
 
