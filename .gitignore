@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+*.pdb
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
