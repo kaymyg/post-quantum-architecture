@@ -1,0 +1,28 @@
+name: Spec change
+description: Propose a change or report a flaw in the ZSK-SP specification
+labels: ["spec"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Spec section
+      placeholder: "e.g. 1. Fix capability authentication"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is wrong, missing or ambiguous? Include an attack scenario if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Suggested normative text or design change.
+  - type: textarea
+    id: argument
+    attributes:
+      label: Security argument
+      description: Why the change fixes the problem, and what it costs (wire size, round trips, complexity).

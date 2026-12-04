@@ -1,4 +1,4 @@
-# ZSK-SP v0.2, normative corrections
+# ZSK-SP (Zero-Static-Key Session Protocol) v0.2, normative corrections
 
 > Status: draft, implementation baseline for the Rust testbed.
 

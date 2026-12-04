@@ -1,10 +1,17 @@
-# quantum-reengineering
+# Post-Quantum Architecture Research
 
-**NCT, Novel Quantum Technology.** Research and reference implementation of **ZSK-SP**, a post-quantum secure session protocol with distributed (3-of-5) credential authorization and independent compromise recovery.
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+Research into session and identity architectures built entirely on post-quantum primitives.
+
+**Flagship protocol: ZSK-SP, the Zero-Static-Key Session Protocol.** Endpoints never hold a long-term private key. Sessions run on short-lived ML-KEM keys carried in credentials signed by a 3-of-5 quorum of independent authorities, with a recovery path that does not trust a compromised session.
 
 > Status: specification v0.2 (draft). The Rust testbed has not started yet.
 
-## What ZSK-SP is
+## ZSK-SP at a glance
+
+ZSK-SP stands for **Zero-Static-Key Session Protocol**.
 
 ZSK-SP establishes authenticated, encrypted sessions between endpoints using post-quantum primitives only:
 
@@ -49,6 +56,22 @@ Full spec: [`docs/ZSK-SP-v0.2.md`](docs/ZSK-SP-v0.2.md)
 
 Does ZSK-SP's independent recovery give a measurable security advantage over existing post-quantum ratchet designs? If it does, that is the contribution. If not, the architecture changes.
 
-## Contributing
+## Get involved
 
-Issues and pull requests are welcome, especially reviews of the spec. This is an unaudited research protocol, so do not use it to protect real data.
+This project is open to contributors, and you do not need to be a cryptographer to help. Useful contributions include:
+
+- **Spec review**, find gaps, ambiguities or attacks in [`docs/ZSK-SP-v0.2.md`](docs/ZSK-SP-v0.2.md)
+- **Rust implementation**, the testbed is the next milestone
+- **Formal analysis**, models in ProVerif, Tamarin or similar
+- **Benchmarks and simulation**, the recovery comparison in the research question
+- **Docs**, diagrams, explanations, examples
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Questions and ideas go in [Discussions](../../discussions).
+
+## Status and safety
+
+ZSK-SP is an unaudited research protocol. Do not use it to protect real data. Report security problems in the spec or code as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+[Apache License 2.0](LICENSE).
